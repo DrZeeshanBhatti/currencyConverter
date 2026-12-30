@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#4CAF50"
+    android:gravity="center"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="168dp"
+        android:layout_marginBottom="20dp"
+        android:background="#FFC107"
+        android:gravity="center"
+        android:text="Convert Currency Rate"
+        android:textColor="#FFFFFF"
+        android:textSize="45sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/txtAmount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="20dp"
+        android:backgroundTint="#F6F6F6"
+        android:ems="10"
+        android:hint="Enter Amount"
+        android:inputType="number|numberDecimal"
+        android:textSize="24sp" />
+
+    <TextView
+        android:id="@+id/txtViewResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:gravity="center"
+        android:text="0"
+        android:textColor="#E4DADA"
+        android:textSize="44sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btnPKR"
+        android:layout_width="203dp"
+        android:layout_height="89dp"
+        android:layout_marginTop="20dp"
+        android:text="USD to PKR"
+        android:textSize="24sp" />
+
+    <Button
+        android:id="@+id/btnUSD"
+        android:layout_width="203dp"
+        android:layout_height="89dp"
+        android:layout_marginTop="20dp"
+        android:text="PKR to USD"
+        android:textSize="24sp" />
+
+</LinearLayout>
